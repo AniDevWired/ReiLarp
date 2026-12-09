@@ -1,0 +1,64 @@
+configuration {
+    font: "JetBrainsMono Nerd Font Propo 12";
+}
+
+* {
+    /* Rei Theme */
+    bg-opaque:  #e2e6ef;
+    surface1:   #d8dee9;
+    crust:      #adb3c1;
+    text:       #6d7697;
+    red:        #ea4230;
+    
+    background-color: transparent;
+    text-color:       @text;
+}
+
+window {
+    background-color: transparent;
+    border:           0px;
+    border-color:     @crust;
+    width:            100%;    
+    padding:          800px;
+}
+
+mainbox {
+    children: [ inputbar, listview ];
+}
+
+inputbar {
+    background-color: @bg-opaque;
+    text-color:       @text;
+    children:         [ prompt, entry ];
+    padding:          8px;
+}
+
+prompt {
+    text-color: @text;
+}
+
+entry {
+    text-color:   @text;
+    cursor-color: @red;
+}
+
+listview {
+    lines:        10;
+    fixed-height: true;
+    scrollbar:    false;
+    spacing:      4px;
+}
+
+element {
+    padding:      8px;
+}
+
+element normal normal, element alternate normal {
+    background-color: transparent;
+    text-color:       @text;
+}
+
+element selected normal {
+    background-color: @surface1;
+    text-color:       @text;
+}
