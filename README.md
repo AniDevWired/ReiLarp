@@ -54,3 +54,5 @@ Open `lxappearance` and select:
    - **Cursor:** Miku cursor
 
 ## Screenshots
+<img width="1920" height="1080" alt="Screenshot_2026-12-09_16-37-40" src="https://github.com/user-attachments/assets/b1061eac-e48b-48ea-878b-cfbe30ed9875" />
+<img width="1920" height="1080" alt="Screenshot_2026-12-09_16-38-14" src="https://github.com/user-attachments/assets/2d110408-2edf-4ca1-9c6f-8d929c8787d6" />
